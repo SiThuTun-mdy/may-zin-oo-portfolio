@@ -24,4 +24,4 @@ python3 -m http.server 8000
 ```
 
 ## Deploy
-Published with GitHub Pages from the `main` branch root.
+Published with GitHub Pages from the `main` branch root at https://mayzinoo.info.
